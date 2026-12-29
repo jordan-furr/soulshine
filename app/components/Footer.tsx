@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { WHATSAPP_NUMBER, WHATSAPP_URL } from '@/lib/content/contact'
 
 type FooterProps = {
   locale: string
@@ -76,8 +77,8 @@ export default function Footer({
               </Link>
             </li>
             <li>
-              <a href="https://wa.me/41763226082" className="footer__col-link">
-                +41 76 322 60 82
+              <a href={WHATSAPP_URL} className="footer__col-link">
+                {WHATSAPP_NUMBER}
               </a>
             </li>
           </ul>
