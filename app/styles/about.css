@@ -84,7 +84,8 @@
 .about-split__image-wrapper {
   position: relative;
   width: 100%;
-  aspect-ratio: 3 / 4;
+  /* matches the image, so its edge labels aren't cropped */
+  aspect-ratio: 1193 / 1318;
   overflow: hidden;
 }
 
