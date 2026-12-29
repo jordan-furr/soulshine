@@ -35,8 +35,8 @@ export default function TriptychHero({
 
       <div className="triptych__panel-right reveal">
         <Image
-          src="/images/drum.JPG"
-          alt="Sarah playing the drum"
+          src="/images/sarah-drum-jungle.webp"
+          alt="Painted portrait of Sarah playing her drum beside a jungle waterfall"
           fill
           priority
           sizes="33vw"

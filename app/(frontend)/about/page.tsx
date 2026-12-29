@@ -24,8 +24,8 @@ export default function AboutPage() {
         <div className="about-split">
           <div className="about-split__image-wrapper reveal">
             <Image
-              src="/images/sarah-about.jpeg"
-              alt="Sarah"
+              src="/images/sarah-directions.webp"
+              alt="Painted portrait of Sarah laughing, surrounded by the animals of the directions: condor, hummingbird, jaguar, serpent and wolf, with a lion beside her"
               fill
               sizes="(max-width: 900px) 100vw, 420px"
               className="about-split__image"
